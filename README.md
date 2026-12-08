@@ -38,7 +38,7 @@ Aplikasi web pemutar lagu upacara bendera dan lagu wajib nasional Indonesia leng
 ```text
 upacara/
 ├── index.html      # Halaman utama aplikasi (HTML, CSS, JS)
-├── fonts/          # Font kustom (_salt.otf)
+├── fonts/          # Font kustom (salt.otf)
 ├── lagu/           # Berkas audio (.mp3) dan lirik (.lrc)
 └── README.md
 ```
